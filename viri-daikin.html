@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stanje 29. 11. 2026. Besedilo je vzorec za prikaz, napisano brez plačila.">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://www.ivofrank.com/viri-daikin.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sl_SI">
+  <meta property="og:url" content="https://www.ivofrank.com/viri-daikin.html">
+  <meta property="og:title" content="Seznam virov: Daikin Altherma 3 R, pet e-poštnih sporočil | Ivo Frank">
+  <meta property="og:description" content="Stanje 29. 11. 2026. Besedilo je vzorec za prikaz, napisano brez plačila.">
+  <meta property="og:image" content="https://www.ivofrank.com/Ivo-LOGO.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <title>Seznam virov: Daikin Altherma 3 R, pet e-poštnih sporočil | Ivo Frank</title>
+  <style>
+    /* =========================================================
+       DESIGN TOKENS
+       ========================================================= */
+    :root {
+      --color-amber: #D4A843;
+      --color-amber-dark: #B8923A;
+      --color-amber-light: #F5E6C8;
+      --color-ink: #1A1A1A;
+      --color-ink-soft: #333333;
+      --color-mute: #666666;
+      --color-paper: #FAFAFA;
+      --color-white: #FFFFFF;
+      --color-border: #E5E5E5;
+      --color-focus: #B8923A;
+      --color-error: #C0392B;
+      --color-success: #27AE60;
+
+      --font-stack: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+
+      --text-xs: 0.75rem;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.125rem;
+      --text-xl: 1.25rem;
+      --text-2xl: 1.5rem;
+      --text-3xl: 2rem;
+      --text-4xl: 2.5rem;
+      --text-5xl: 3rem;
+
+      --leading-tight: 1.1;
+      --leading-snug: 1.375;
+      --leading-normal: 1.6;
+      --leading-relaxed: 1.75;
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+
+      --container-max: 72rem;
+      --container-pad: var(--space-6);
+
+      --radius: 8px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font-stack);
+      font-size: var(--text-base);
+      line-height: var(--leading-normal);
+      color: var(--color-ink);
+      background: var(--color-paper);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    h1, h2, h3, h4, p, ul, ol, blockquote, table, figure { margin: 0; }
+    ul, ol { padding-left: 1.25rem; }
+    a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 2px; }
+    img, svg { display: block; max-width: 100%; }
+    button { font: inherit; cursor: pointer; }
+    table { border-collapse: collapse; width: 100%; }
+
+    :focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .container { width: 100%; max-width: var(--container-max); margin-inline: auto; padding-inline: var(--container-pad); }
+    .section { padding-block: var(--space-16); }
+    .prose-narrow { max-width: 54rem; margin-inline: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-amber-dark);
+      font-weight: 600;
+    }
+    .section h2 { font-size: var(--text-3xl); line-height: var(--leading-tight); letter-spacing: -0.01em; margin-top: var(--space-3); }
+    .section p { color: var(--color-ink-soft); }
+    .lead { font-size: var(--text-lg); line-height: var(--leading-snug); color: var(--color-ink-soft); }
+
+    .skip-link {
+      position: absolute; left: var(--space-4); top: -100px; z-index: 1000;
+      background: var(--color-ink); color: var(--color-white);
+      padding: var(--space-3) var(--space-4); border-radius: var(--radius);
+      transition: top 0.2s ease; text-decoration: none;
+    }
+    .skip-link:focus { top: var(--space-4); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+      min-height: 52px; padding-inline: var(--space-6); border: none; border-radius: var(--radius);
+      font-size: var(--text-base); font-weight: 600; letter-spacing: 0.01em; text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn--primary { background: var(--color-amber); color: var(--color-ink); }
+    .btn--primary:hover, .btn--primary:focus-visible { background: var(--color-amber-dark); color: var(--color-white); }
+    .btn--primary:active { transform: translateY(1px); }
+    .btn--secondary { background: var(--color-ink); color: var(--color-white); }
+    .btn--secondary:hover { background: var(--color-ink-soft); }
+    .btn--block { width: 100%; }
+    .btn[disabled] { opacity: 0.6; cursor: not-allowed; }
+
+        /* =========================================================
+       HERO — EDITORIAL MINIMALIZEM
+       ========================================================= */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle 700px at 50% 0%, rgba(212, 168, 67, 0.15) 0%, transparent 85%),
+        var(--color-paper);
+      color: var(--color-ink);
+      border-bottom: 1px solid rgba(184, 146, 58, 0.25);
+      padding-block: var(--space-16) var(--space-12);
+      overflow: hidden;
+    }
+
+    .hero__inner {
+      max-width: 46rem;
+      margin-inline: auto;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero__meta {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--color-amber-dark);
+      margin-bottom: var(--space-6);
+    }
+    .hero__meta::before {
+      content: "";
+      display: inline-block;
+      width: 16px;
+      height: 1px;
+      background: var(--color-amber-dark);
+    }
+
+    .hero__highlight {
+      color: var(--color-amber-dark);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(var(--text-2xl), 5vw, var(--text-4xl));
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: var(--space-6);
+      color: var(--color-ink);
+      font-weight: 700;
+    }
+
+    .hero__sub {
+      font-size: var(--text-lg);
+      line-height: var(--leading-normal);
+      color: var(--color-ink-soft);
+      margin-bottom: var(--space-8);
+    }
+
+    .hero__offer-card {
+      background: rgba(212, 168, 67, 0.07);
+      border: 1px solid rgba(184, 146, 58, 0.3);
+      border-left: 3px solid var(--color-amber);
+      border-radius: var(--radius);
+      padding: var(--space-4) var(--space-5);
+      text-align: left;
+      margin-bottom: var(--space-8);
+      max-width: 42rem;
+    }
+    .hero__offer-card strong {
+      color: var(--color-amber-dark);
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: var(--space-1);
+    }
+    .hero__offer-card p {
+      font-size: var(--text-base);
+      color: var(--color-ink);
+      line-height: var(--leading-snug);
+    }
+
+    .hero .btn--primary {
+      background: var(--color-amber);
+      color: var(--color-ink);
+      border: 1px solid var(--color-amber-dark);
+      box-shadow: none;
+      font-weight: 600;
+      padding-inline: var(--space-6);
+      width: 100%;
+      max-width: 24rem;
+      margin-inline: auto;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .hero .btn--primary:hover,
+    .hero .btn--primary:focus-visible {
+      background: var(--color-amber-dark);
+      color: var(--color-white);
+      border-color: var(--color-amber-dark);
+      transform: none;
+    }
+    @media (min-width: 48rem) {
+      .hero .btn--primary { width: auto; max-width: 32rem; }
+    }
+
+    .hero__micro {
+      font-size: var(--text-xs);
+      font-family: var(--font-mono);
+      letter-spacing: 0.06em;
+      color: var(--color-mute);
+      margin-top: var(--space-4);
+    }
+
+    /* Gold decorative quote mark */
+    .piece__quote,
+    blockquote {
+      position: relative;
+      padding-left: var(--space-5);
+      border-left: 3px solid var(--color-amber);
+    }
+    .piece__quote::before,
+    blockquote::before {
+      content: "“";
+      position: absolute;
+      left: 6px;
+      top: -12px;
+      font-size: 2.2rem;
+      font-family: Georgia, serif;
+      color: var(--color-amber);
+      opacity: 0.4;
+      line-height: 1;
+    }
+
+/* Work Pieces */
+    .piece { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-6); margin-top: var(--space-6); }
+    .piece:first-child { margin-top: var(--space-8); }
+    .piece__title { font-size: var(--text-xl); font-weight: 700; color: var(--color-ink); margin-bottom: var(--space-2); }
+    .piece__problem { font-size: var(--text-base); color: var(--color-ink-soft); margin-bottom: var(--space-3); }
+    .piece__mechanism { font-size: var(--text-base); color: var(--color-ink); font-weight: 600; margin-bottom: var(--space-3); }
+    .piece__detail { font-size: var(--text-sm); color: var(--color-ink-soft); margin-bottom: var(--space-4); }
+    .piece__quote {
+      font-size: var(--text-base); color: var(--color-ink); font-style: italic;
+      border-left: 3px solid var(--color-amber); padding-left: var(--space-4);
+      margin-bottom: var(--space-4); line-height: var(--leading-snug);
+    }
+    .piece__label { font-family: var(--font-mono); font-weight: 600; color: var(--color-amber-dark); }
+        /* Accentni gumb za portfolio (Polna jantarna) */
+    .piece-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      padding: var(--space-2) var(--space-5);
+      background: var(--color-amber);
+      color: var(--color-ink);
+      border: 1px solid var(--color-amber-dark);
+      border-radius: var(--radius);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.15s ease, color 0.15s ease;
+      margin-top: var(--space-2);
+    }
+
+    .piece-btn:hover,
+    .piece-btn:focus-visible {
+      background: var(--color-amber-dark);
+      color: var(--color-white);
+      transform: translateY(-1px);
+    }
+
+    .piece-btn:active {
+      transform: translateY(1px);
+    }
+
+    .piece-btn span {
+      display: inline-block;
+      transition: transform 0.15s ease;
+    }
+
+    .piece-btn:hover span {
+      transform: translateX(3px);
+    }
+
+
+    /* How I Work */
+    .how-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-8); }
+    @media (min-width: 64rem) { .how-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } }
+    .how-col { background: var(--color-paper); border: 1px solid var(--color-border); border-top: 4px solid var(--color-amber); border-radius: var(--radius); padding: var(--space-5); }
+    .how-week { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: 0.14em; color: var(--color-mute); margin-bottom: var(--space-1); }
+    .how-title { font-size: var(--text-lg); font-weight: 700; color: var(--color-ink); margin-bottom: var(--space-3); }
+    .how-list { list-style: none; padding: 0; margin: 0; }
+    .how-list li { font-size: var(--text-sm); color: var(--color-ink-soft); padding: var(--space-1) 0 var(--space-1) var(--space-4); position: relative; line-height: var(--leading-snug); }
+    .how-list li::before { content: "•"; position: absolute; left: 0; color: var(--color-amber-dark); font-family: var(--font-mono); }
+    .trust { background: var(--color-white); }
+    .trust__body { font-size: var(--text-lg); color: var(--color-ink-soft); margin-top: var(--space-3); }
+    .trust__limits { display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-8); }
+    @media (min-width: 48rem) { .trust__limits { grid-template-columns: repeat(2, 1fr); } }
+    .trust-card { padding: var(--space-5); border-radius: var(--radius); border: 1px solid var(--color-border); }
+    .trust-card--limit { background: #FBEAE7; border-color: rgba(192,57,43,0.3); }
+    .trust-card h4 { font-size: var(--text-sm); font-family: var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-mute); margin-bottom: var(--space-2); }
+    .trust-card p { font-size: var(--text-base); color: var(--color-ink); }
+
+    /* Contact Form */
+    .cta-final { background: var(--color-white); border-top: 1px solid var(--color-border); padding-block: var(--space-16); }
+    .cta-final__inner { max-width: 48rem; margin-inline: auto; text-align: center; }
+    .cta-final h2 { font-size: var(--text-2xl); margin-bottom: var(--space-4); }
+    .cta-final p { font-size: var(--text-lg); color: var(--color-ink-soft); margin-bottom: var(--space-6); }
+
+    .form-field { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-4); max-width: 32rem; margin-inline: auto; }
+    .form-field label { font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); }
+    .form-field input, .form-field textarea { min-height: 48px; padding: var(--space-3) var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius); font: inherit; background: var(--color-white); color: var(--color-ink); }
+    .form-field textarea { min-height: 120px; resize: vertical; }
+    .form-field input:focus, .form-field textarea:focus { border-color: var(--color-amber-dark); outline: 2px solid var(--color-focus); outline-offset: 1px; }
+    .form-field input[aria-invalid="true"], .form-field textarea[aria-invalid="true"] { border-color: var(--color-error); }
+    #contact-form { max-width: 32rem; margin-inline: auto; }
+    .form-msg { font-size: var(--text-sm); min-height: 1.25rem; margin-top: var(--space-2); }
+    .form-msg--error { color: var(--color-error); }
+    .form-msg--success { color: var(--color-success); }
+    .microcopy { font-size: var(--text-xs); color: var(--color-mute); margin-top: var(--space-3); text-align: center; }
+
+    /* Footer */
+    .footer { background: var(--color-ink); color: var(--color-white); padding-block: var(--space-12) var(--space-8); }
+    .footer__inner { text-align: center; max-width: 40rem; margin-inline: auto; }
+    .footer__email { font-size: var(--text-2xl); font-weight: 700; color: var(--color-amber); text-decoration: none; display: inline-block; margin-top: var(--space-4); }
+    .footer__email:hover { text-decoration: underline; }
+    .footer__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4) var(--space-6); margin-top: var(--space-6); font-size: var(--text-sm); }
+    .footer__links a { color: var(--color-white); text-decoration: none; }
+    .footer__links a:hover { color: var(--color-amber); text-decoration: underline; }
+    .footer__legal { margin-top: var(--space-8); font-size: var(--text-xs); color: rgba(255,255,255,0.6); }
+    /* piece + process marker rules (moved from body, 2026-11-08) */
+    .positive-list li::before { content: "✓"; position: absolute; left: 0; color: var(--color-amber-dark); font-weight: 700; }
+    .negative-list li::before { content: "✕"; position: absolute; left: 0; color: var(--color-error); font-weight: 700; }
+
+    /* Toast */
+    .toast { position: fixed; left: 50%; bottom: var(--space-6); transform: translateX(-50%) translateY(120%); opacity: 0; background: var(--color-ink); color: var(--color-white); padding: var(--space-4) var(--space-6); border-radius: var(--radius); box-shadow: var(--shadow-md); font-size: var(--text-sm); max-width: 90vw; transition: transform 0.3s ease, opacity 0.3s ease; z-index: 1000; }
+    .toast.is-visible { transform: translateX(-50%) translateY(0); opacity: 1; }
+    .toast--error { background: var(--color-error); }
+    .toast--success { background: var(--color-success); }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+    }
+
+    /* ---- 2026-11-12 relaunch ---- */
+    .hero__sub + .hero__sub { margin-top: calc(-1 * var(--space-4)); }
+    .section-cta { margin-top: var(--space-8); }
+    .about { display: flex; gap: var(--space-6); align-items: flex-start; margin-top: var(--space-6); }
+    .about__photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; border: 2px solid var(--color-amber); }
+    .about__text p + p { margin-top: var(--space-3); }
+    @media (max-width: 480px) { .about { flex-direction: column; } }
+    .price-note { font-weight: 700; color: var(--color-ink); margin-top: var(--space-4); }
+    .plain-list { padding-left: var(--space-6); margin-top: var(--space-4); }
+    .plain-list li { margin-bottom: var(--space-2); color: var(--color-ink-soft); }
+    .section .lead + .lead { margin-top: var(--space-3); }
+    /* ---- layout polish ---- */
+    .bg-white { background: var(--color-white); }
+    .section h2 + p, .section h2 + div, .section h2 + ul { margin-top: var(--space-5); }
+    .section .lead { font-size: var(--text-lg); line-height: var(--leading-relaxed); }
+    .pull { border-left: 3px solid var(--color-amber); padding-left: var(--space-5); margin-top: var(--space-8);
+            font-size: var(--text-xl); font-weight: 700; line-height: var(--leading-tight); color: var(--color-ink) !important; }
+    .proof-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: var(--space-4); margin-top: var(--space-6); }
+    .proof-card { background: var(--color-paper); border: 1px solid var(--color-border); border-top: 3px solid var(--color-amber); border-radius: var(--radius); padding: var(--space-5); }
+    .proof-card__brand { font-family: var(--font-mono); font-size: var(--text-xs); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-amber-dark) !important; font-weight: 600; }
+    .proof-card p + p { margin-top: var(--space-2); color: var(--color-ink) !important; }
+    .table-card { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-2) var(--space-4) var(--space-4); margin-top: var(--space-6); overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .about-card { background: var(--color-white); border: 1px solid var(--color-border); border-left: 3px solid var(--color-amber); border-radius: var(--radius); padding: var(--space-6); }
+    .about-card .about__lead { font-size: var(--text-lg); font-weight: 700; color: var(--color-ink) !important; line-height: var(--leading-tight); }
+    .about-card p + p { margin-top: var(--space-3); }
+    .list-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6); margin-top: var(--space-6); }
+    .list-card { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius); padding: var(--space-6); }
+    .list-card h3 { font-size: var(--text-xl); margin-bottom: var(--space-4); }
+    .list-card ul + ul { margin-top: 0; }
+    .price-box { display: inline-block; margin-top: var(--space-6); padding: var(--space-4) var(--space-6); background: var(--color-amber-light); border: 1px solid var(--color-amber); border-radius: var(--radius); font-weight: 700; color: var(--color-ink) !important; }
+    /* heading scale: the hero headline is always the biggest, section headings one step smaller (phone + desktop) */
+    .hero h1 { font-size: clamp(var(--text-3xl), 7vw, var(--text-5xl)); }
+    .section h2, .cta-final h2 { font-size: clamp(var(--text-2xl), 4vw, var(--text-3xl)); line-height: var(--leading-tight); }
+    .cta-final .microcopy { font-size: var(--text-sm); color: var(--color-mute); margin-top: var(--space-3); }
+
+    /* ---- 2026-11-28 homepage v4 ---- */
+    .piece__label { margin-right: var(--space-1); }
+    .piece__src { font-size: var(--text-sm); color: var(--color-ink-soft); margin-bottom: var(--space-3); }
+    .piece__note { font-size: var(--text-base); color: var(--color-ink); font-weight: 600; margin-bottom: var(--space-3); }
+    .src-link { color: var(--color-amber-dark); font-weight: 600; }
+    .core-list { list-style: none; padding: 0; margin-top: var(--space-6); }
+    .core-list li { position: relative; padding: var(--space-2) 0 var(--space-2) var(--space-6); color: var(--color-ink-soft); font-size: var(--text-lg); line-height: var(--leading-relaxed); }
+    .core-list li::before { content: "✓"; position: absolute; left: 0; color: var(--color-amber-dark); font-weight: 700; }
+    .section h3 { font-size: var(--text-xl); margin-top: var(--space-8); margin-bottom: var(--space-3); }
+    table.viri { font-size: var(--text-sm); line-height: var(--leading-snug); }
+    table.viri th, table.viri td { text-align: left; vertical-align: top; padding: var(--space-3) var(--space-2); border-bottom: 1px solid var(--color-border); overflow-wrap: anywhere; }
+    table.viri th { font-weight: 700; white-space: nowrap; }
+    table.viri td:first-child { white-space: nowrap; font-weight: 600; }
+  </style>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script>
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Na vsebino</a>
+  <header class="hero" role="banner">
+    <div class="container hero__inner">
+      <div class="hero__meta"><a href="/" style="color: inherit;">Ivo Frank</a> · Seznam virov</div>
+      <h1>Seznam virov: Daikin Altherma 3 R, pet e-poštnih sporočil</h1>
+      <p class="hero__sub">Stanje 29. 11. 2026. Besedilo je vzorec za prikaz, napisano brez plačila.</p>
+      <a href="https://flat-sodium-9d4.notion.site/Daikin-Altherma-3-R-5-dnevna-e-po-tna-sekvenca-lead-gen-za-izvajalca-413996240a668073acf2e1316e346598" class="btn btn--primary" target="_blank" rel="noopener">preberite celotno besedilo →</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section bg-white">
+      <div class="container">
+        <h2>Številke</h2>
+        <div class="table-card"><table class="viri">
+          <thead><tr><th>E-pošta</th><th>Stavek, kot stoji v besedilu</th><th>Vir</th><th>Preverjeno</th></tr></thead><tbody>
+          <tr><td>1</td><td>Od 24. do 30. 11. 2026 je bila najvišja dovoljena cena kurilnega olja 1,361 EUR za liter, za 1.000 litrov 1.361 EUR brez prevoza (gov.si, preverjeno 28. 11. 2026).</td><td>GOV.SI, Ministrstvo za infrastrukturo in energetiko, »Od jutri nižje cene bencina, dizla in kurilnega olja« (23. 11. 2026), <a href="https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/" class="src-link" target="_blank" rel="noopener">https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/</a></td><td>29. 11. 2026. Številka »24. do 30. 11. 2026«: vir navaja »od jutri, 24. novembra 2026 do vključno ponedeljka 30. novembra 2026«. Cena velja samo ta teden. Od 1. 12. 2026 je podatek zastarel.</td></tr>
+          <tr><td>1</td><td>Od 24. do 30. 11. 2026 je bila najvišja dovoljena cena kurilnega olja 1,361 EUR za liter, za 1.000 litrov 1.361 EUR brez prevoza (gov.si, preverjeno 28. 11. 2026).</td><td>GOV.SI, Ministrstvo za infrastrukturo in energetiko, »Od jutri nižje cene bencina, dizla in kurilnega olja« (23. 11. 2026), <a href="https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/" class="src-link" target="_blank" rel="noopener">https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/</a></td><td>29. 11. 2026. Številka »1,361 EUR za liter«: vir navaja »1,361 evra za liter kurilnega olja«. Najvišja dovoljena drobnoprodajna cena, velja od 24. do vključno 30. 11. 2026.</td></tr>
+          <tr><td>1</td><td>Od 24. do 30. 11. 2026 je bila najvišja dovoljena cena kurilnega olja 1,361 EUR za liter, za 1.000 litrov 1.361 EUR brez prevoza (gov.si, preverjeno 28. 11. 2026).</td><td>GOV.SI, Ministrstvo za infrastrukturo in energetiko, »Od jutri nižje cene bencina, dizla in kurilnega olja« (23. 11. 2026), <a href="https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/" class="src-link" target="_blank" rel="noopener">https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/</a></td><td>29. 11. 2026. Številka »1.000 litrov«: vir navaja »Pri naročeni količini 1.000 litrov kurilnega olja«. Velja za isti teden.</td></tr>
+          <tr><td>1</td><td>Od 24. do 30. 11. 2026 je bila najvišja dovoljena cena kurilnega olja 1,361 EUR za liter, za 1.000 litrov 1.361 EUR brez prevoza (gov.si, preverjeno 28. 11. 2026).</td><td>GOV.SI, Ministrstvo za infrastrukturo in energetiko, »Od jutri nižje cene bencina, dizla in kurilnega olja« (23. 11. 2026), <a href="https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/" class="src-link" target="_blank" rel="noopener">https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/</a></td><td>29. 11. 2026. Številka »1.361 EUR«: vir navaja »bo potrošnik tako plačal 1.361 evrov (brez prevoza)«. Velja za isti teden, brez prevoza.</td></tr>
+          <tr><td>1</td><td>Od 24. do 30. 11. 2026 je bila najvišja dovoljena cena kurilnega olja 1,361 EUR za liter, za 1.000 litrov 1.361 EUR brez prevoza (gov.si, preverjeno 28. 11. 2026).</td><td>GOV.SI, Ministrstvo za infrastrukturo in energetiko, »Od jutri nižje cene bencina, dizla in kurilnega olja« (23. 11. 2026), <a href="https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/" class="src-link" target="_blank" rel="noopener">https://www.gov.si/novice/2026-11-23-od-jutri-nizje-cene-bencina-dizla-in-kurilnega-olja/</a></td><td>29. 11. 2026. Številka »28. 11. 2026«: to je dan, ko je bila stran prebrana za besedilo, ne dan objave. Novica je objavljena 23. 11. 2026.</td></tr>
+          <tr><td>1</td><td>Novega kotla na olje zakon od leta 2023 ne dovoli več vgraditi.</td><td>IRI UL (Inštitut za raziskave in razvoj UL), »Podrobna analiza sektorja stavb v Sloveniji«, <a href="https://iri.uni-lj.si/wp-content/uploads/2023/12/Podrobna-analiza-sektorja-stavb-v-Sloveniji_SLO-verzija_final.pdf" class="src-link" target="_blank" rel="noopener">https://iri.uni-lj.si/wp-content/uploads/2023/12/Podrobna-analiza-sektorja-stavb-v-Sloveniji_SLO-verzija_final.pdf</a></td><td>29. 11. 2026. Številka »2023«: vir navaja, da Zakon o spodbujanju uporabe obnovljivih virov energije »od leta 2023 prepoveduje načrtovanje in vgradnjo novih kotlov na kurilno olje, mazut in premog«. Velja samo za olje, mazut in premog, ne za plin.</td></tr>
+          <tr><td>1</td><td>Tako povzema analiza IRI UL s konca istega leta.</td><td>IRI UL (Inštitut za raziskave in razvoj UL), »Podrobna analiza sektorja stavb v Sloveniji«, <a href="https://iri.uni-lj.si/wp-content/uploads/2023/12/Podrobna-analiza-sektorja-stavb-v-Sloveniji_SLO-verzija_final.pdf" class="src-link" target="_blank" rel="noopener">https://iri.uni-lj.si/wp-content/uploads/2023/12/Podrobna-analiza-sektorja-stavb-v-Sloveniji_SLO-verzija_final.pdf</a></td><td>29. 11. 2026. Številka »konec leta 2023«: dokument v besedilu datuma nima. Datoteka je objavljena v mapi 2023/12, torej decembra 2023.</td></tr>
+          <tr><td>1</td><td>Ob zamenjavi kotla centralnega ogrevanja s toplotno črpalko da Eko sklad do 50 % priznanih stroškov, največ 4.500 EUR.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »50 %«: vir navaja »50 % priznanih stroškov naložbe, vendar ne več kot 4.500 EUR, pri zamenjavi stare kurilne naprave, ki zagotavlja toploto centralnemu sistemu ogrevanja stavbe, z novo toplotno črpalko«. Velja za toplotno črpalko zrak/voda in samo ob pogojih iz naslednjega stavka v besedilu.</td></tr>
+          <tr><td>1</td><td>Ob zamenjavi kotla centralnega ogrevanja s toplotno črpalko da Eko sklad do 50 % priznanih stroškov, največ 4.500 EUR.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »4.500 EUR«: isti stavek vira, »vendar ne več kot 4.500 EUR«. Brez zamenjave take naprave je spodbuda nižja.</td></tr>
+          <tr><td>2</td><td>Pri 35 °C in pri 55 °C ista naprava ne greje enako učinkovito.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »35 °C«: katalog ima za izhodno vodo 35 °C svojo vrstico sezonske učinkovitosti ogrevanja, ločeno od vrstice za 55 °C.</td></tr>
+          <tr><td>2</td><td>Pri 35 °C in pri 55 °C ista naprava ne greje enako učinkovito.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »55 °C«: vrstica za izhodno vodo 55 °C navaja nižje odstotke kot vrstica za 35 °C.</td></tr>
+          <tr><td>2</td><td>Daikin za Altherma 3 R navaja dve vrednosti sezonske učinkovitosti ogrevanja.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »dve vrednosti«: ena za izhodno vodo 35 °C in ena za 55 °C, obe v povprečnem podnebju.</td></tr>
+          <tr><td>2</td><td>Ko naprava pošilja v sistem vodo s 35 °C, je učinkovitost 176 do 179 %.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »35 °C«: pogoj je izhodna voda 35 °C v povprečnem podnebju.</td></tr>
+          <tr><td>2</td><td>Ko naprava pošilja v sistem vodo s 35 °C, je učinkovitost 176 do 179 %.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »176 do 179 %«: tabele katalogovih izvedb, ki samo grejejo, navajajo 176 in 179 %. To je razpon, ne vrednost za posamezno velikost. Izvedbe, ki tudi hladijo, ima katalog v ločenih tabelah z drugimi vrednostmi.</td></tr>
+          <tr><td>2</td><td>Pri 55 °C je 127 do 130 %.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »55 °C«: pogoj je izhodna voda 55 °C v povprečnem podnebju.</td></tr>
+          <tr><td>2</td><td>Pri 55 °C je 127 do 130 %.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »127 do 130 %«: iste tabele izvedb, ki samo grejejo, navajajo 127 in 130 %. Izvedbe, ki tudi hladijo, imajo v katalogu ločene vrednosti.</td></tr>
+          <tr><td>2</td><td>Ni za vas, če sistem potrebuje vodo nad 65 °C.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »65 °C«: zgornja meja območja izhodne vode pri ogrevanju v katalogu je 65 °C.</td></tr>
+          <tr><td>2</td><td>Območje izhodne vode pri ogrevanju je 15 do 65 °C.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »15 do 65 °C«: katalog za notranje enote pri ogrevanju navaja na strani vode najmanj 15 in največ 65 °C.</td></tr>
+          <tr><td>2</td><td>Ste bliže 35 ali 55 °C?</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »35«: ista temperatura izhodne vode kot v vrstici kataloga za 35 °C. Vprašanje za bralca, ne nova trditev.</td></tr>
+          <tr><td>2</td><td>Ste bliže 35 ali 55 °C?</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »55 °C«: ista temperatura izhodne vode kot v vrstici kataloga za 55 °C. Vprašanje za bralca, ne nova trditev.</td></tr>
+          <tr><td>3</td><td>Eko sklad zahteva 140 %. Seznam kaže več.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »140 %« (zadeva e-pošte): spodnja meja sezonske energijske učinkovitosti ogrevanja za toplotno črpalko zrak/voda, »zrak/voda 140«.</td></tr>
+          <tr><td>3</td><td>Pogoj za toplotno črpalko zrak/voda je sezonska učinkovitost najmanj 140 % pri 35 °C.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »140 %«: »Spodnja mejna vrednost sezonske energijske učinkovitosti ogrevanja prostorov ηs (%) v povprečnih podnebnih razmerah«, za zrak/voda 140.</td></tr>
+          <tr><td>3</td><td>Pogoj za toplotno črpalko zrak/voda je sezonska učinkovitost najmanj 140 % pri 35 °C.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »35 °C«: meja velja »za uporabo pri nizki temperaturi (35°C)«.</td></tr>
+          <tr><td>3</td><td>Na seznamu Eko sklada z oznako 22. 10. 2026 so Daikinove kombinacije Altherma 3 R navedene s 176 do 181 % pri 35 °C.</td><td>Eko sklad, »Informativni seznam ogrevalnih toplotnih črpalk« z oznako 22. 10. 2026 (xlsx), <a href="https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx</a></td><td>29. 11. 2026. Številka »22. 10. 2026«: seznam s to oznako je še dosegljiv in nespremenjen. Na strani poziva Eko sklad zdaj objavlja novejši seznam z oznako 17. 11. 2026. Daikinove vrstice so v obeh enake.</td></tr>
+          <tr><td>3</td><td>Na seznamu Eko sklada z oznako 22. 10. 2026 so Daikinove kombinacije Altherma 3 R navedene s 176 do 181 % pri 35 °C.</td><td>Eko sklad, »Informativni seznam ogrevalnih toplotnih črpalk« z oznako 22. 10. 2026 (xlsx), <a href="https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx</a></td><td>29. 11. 2026. Številka »176 do 181 %«: Daikinove kombinacije z zunanjimi enotami ERGA04, ERGA06 in ERGA08 (EAV3) so na seznamu navedene od 176 do 181 %. Seznam jih navaja po kodah enot, ne z imenom Altherma 3 R.</td></tr>
+          <tr><td>3</td><td>Na seznamu Eko sklada z oznako 22. 10. 2026 so Daikinove kombinacije Altherma 3 R navedene s 176 do 181 % pri 35 °C.</td><td>Eko sklad, »Informativni seznam ogrevalnih toplotnih črpalk« z oznako 22. 10. 2026 (xlsx), <a href="https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx</a></td><td>29. 11. 2026. Številka »35 °C«: stolpec seznama je sezonska energijska učinkovitost pri ogrevanju prostorov za uporabo pri nizki temperaturi (35 °C) v povprečnih podnebnih razmerah.</td></tr>
+          <tr><td>3</td><td>Daikin navaja, da zunanja enota črpa toploto iz zraka še pri -25 °C.</td><td>Daikin, daikin.si, stran izdelka »Daikin Altherma 3 R, ERGA-EVH«, <a href="https://www.daikin.si/sl_sl/izdelki/product.html/ERGA-EVH.html" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/sl_sl/izdelki/product.html/ERGA-EVH.html</a></td><td>29. 11. 2026. Številka »-25 °C«: stran navaja »Zunanja enota izloča toploto iz zunanjega zraka, celo pri -25°C«. Moč je pri tem lahko zmanjšana (glej naslednjo vrstico).</td></tr>
+          <tr><td>3</td><td>Pod -25 °C se enota ustavi.</td><td>Daikin Europe, »Daikin Altherma low temperature split, Technical Data EHBH-E6V / EHBH-E9W / EHBX-E6V / EHBX-E9W« (EEDEN22, v angleščini). Na Daikinovih straneh ob preverjanju 29. 11. 2026 javne povezave do tega dokumenta ni bilo najti. Kopija dokumenta pri tretji osebi: <a href="https://renewableheatinghub.co.uk/wp-content/uploads/wpforo/attachments/6370/10578-Daikin-EHBHX-E6VE9WData-BooksEEDEN22English-3.pdf" class="src-link" target="_blank" rel="noopener">https://renewableheatinghub.co.uk/wp-content/uploads/wpforo/attachments/6370/10578-Daikin-EHBHX-E6VE9WData-BooksEEDEN22English-3.pdf</a></td><td>29. 11. 2026. Številka »-25 °C«: diagram delovanja v tehničnih podatkih pravi, da se zunanja enota ustavi, ko je zunanja temperatura nižja od -25 °C.</td></tr>
+          <tr><td>3</td><td>Katalog za zunanjo enoto pri ogrevanju navaja nominalno 44 do 49 dBA, odvisno od velikosti.</td><td>Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. Številka »44 do 49 dBA«: nominalna raven zvočnega tlaka zunanje enote pri ogrevanju, 44, 47 in 49 dBA za tri velikosti. Merilne razdalje katalog ne navaja, zato to ni raven hrupa pri vašem oknu.</td></tr>
+          <tr><td>3</td><td>Po navedbah Žurnal24 je hrup v notranjem vogalu hiše lahko do 10 dB večji.</td><td>Žurnal24, Pod streho, »Hrup sosedove toplotne črpalke mi najeda živce. Kako lahko ukrepam?« (17. 1. 2021), <a href="https://www.zurnal24.si/pod-streho/varcna-hisa/hrup-sosedove-toplotne-crpalke-mi-najeda-zivce-kako-lahko-ukrepam-360219" class="src-link" target="_blank" rel="noopener">https://www.zurnal24.si/pod-streho/varcna-hisa/hrup-sosedove-toplotne-crpalke-mi-najeda-zivce-kako-lahko-ukrepam-360219</a></td><td>29. 11. 2026. Številka »10 dB«: vir navaja »Hrup bo tudi do 10 dB večji, če zunanjo enoto postavimo na notranjem vogalu hiše (oblika črke L) ali med stenami, ki so postavljene v obliki črke U.« Navedba medija, ne meritev za ta model.</td></tr>
+          <tr><td>4</td><td>Po ZVPot-1 odgovarja prodajalec, če je bila napaka že ob dobavi in se pokaže v dveh letih po njej.</td><td>Računovodstvo.net, Zakon o varstvu potrošnikov (ZVPot-1), »78. člen (jamčevalni rok)«, <a href="https://www.racunovodstvo.net/zakonodaja/zvpot/78-clen" class="src-link" target="_blank" rel="noopener">https://www.racunovodstvo.net/zakonodaja/zvpot/78-clen</a></td><td>29. 11. 2026. Številka »dveh letih«: zakon navaja »Prodajalec odgovarja za vsako neskladnost blaga, ki obstaja ob dobavi blaga in ki se pokaže v dveh letih od dobave blaga.« To je odgovornost prodajalca, ne garancija proizvajalca. Velja za potrošnike.</td></tr>
+          <tr><td>4</td><td>Zdaj cena: okvirno od 6.000 evrov naprej, z montažo.</td><td>RTV SLO, oglasno sporočilo (avtor Web Center), »Kaj vpliva na ceno toplotne črpalke?« (2. 7. 2025), <a href="https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750" class="src-link" target="_blank" rel="noopener">https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750</a></td><td>29. 11. 2026. Številka »6.000 evrov«: vir navaja »Za dobro izolirano enodružinsko hišo bo toplotna črpalka zrak voda s povprečno močjo 8kW, skupaj z montažo, znašala od približno 6.000 evrov naprej.« Oglasno sporočilo iz leta 2025, splošen okvir, ne cena tega modela.</td></tr>
+          <tr><td>4</td><td>Velja za toplotno črpalko zrak/voda povprečne moči 8 kW in dobro izolirano enodružinsko hišo (oglasno sporočilo na RTV SLO, 2025).</td><td>RTV SLO, oglasno sporočilo (avtor Web Center), »Kaj vpliva na ceno toplotne črpalke?« (2. 7. 2025), <a href="https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750" class="src-link" target="_blank" rel="noopener">https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750</a></td><td>29. 11. 2026. Številka »8 kW«: isti stavek vira, »s povprečno močjo 8kW«.</td></tr>
+          <tr><td>4</td><td>Velja za toplotno črpalko zrak/voda povprečne moči 8 kW in dobro izolirano enodružinsko hišo (oglasno sporočilo na RTV SLO, 2025).</td><td>RTV SLO, oglasno sporočilo (avtor Web Center), »Kaj vpliva na ceno toplotne črpalke?« (2. 7. 2025), <a href="https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750" class="src-link" target="_blank" rel="noopener">https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750</a></td><td>29. 11. 2026. Številka »2025«: prispevek je objavljen 2. 7. 2025 in označen kot »Oglasno sporočilo«.</td></tr>
+          <tr><td>4</td><td>Krije do 50 % teh stroškov, največ 4.500 EUR, če je bil stari kotel centralnega ogrevanja ob zamenjavi v uporabi in po njej uničen.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »50 %«: »50 % priznanih stroškov naložbe«. Pogoj vira: stara kurilna naprava »je bila v času zamenjave v uporabi, je zagotavljala toploto centralnemu sistemu ogrevanja stavbe in je bila po zamenjavi uničena«.</td></tr>
+          <tr><td>4</td><td>Krije do 50 % teh stroškov, največ 4.500 EUR, če je bil stari kotel centralnega ogrevanja ob zamenjavi v uporabi in po njej uničen.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »4.500 EUR«: »vendar ne več kot 4.500 EUR«, ob istih treh pogojih.</td></tr>
+          <tr><td>5</td><td>Za spodbudo do 50 % potrebujete med drugim tri dokazila:</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »50 %«: ista višja spodbuda kot v e-pošti 1 in 4, ob istih pogojih.</td></tr>
+          <tr><td>5</td><td>Za spodbudo do 50 % potrebujete med drugim tri dokazila:</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Številka »tri dokazila«: poziv za višjo spodbudo zahteva fotografijo stare naprave, fotografijo prostora po odstranitvi in izjavo o uničenju. Zahteva še druge priloge, zato besedilo pravi »med drugim«.</td></tr>
+          <tr><td>5</td><td>Poziv Eko sklada je bil 27. 11. 2026 še odprt in velja do objave zaključka, brez datuma izteka.</td><td>Eko sklad, »Toplotne črpalke: Subvencija« (stran poziva 126SUB-OB26), <a href="https://www.ekosklad.si/prebivalstvo/pridobite-spodbudo/seznam-spodbud/toplotne-crpalke/toplotne-crpalke-subvencija-3" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/pridobite-spodbudo/seznam-spodbud/toplotne-crpalke/toplotne-crpalke-subvencija-3</a></td><td>29. 11. 2026. Številka »27. 11. 2026«: stran 29. 11. 2026 še kaže »Status Odprt« in »Veljavnost poziva Do objave zaključka na spletni strani Eko sklada«. Stanje se lahko spremeni, preverite ga na dan branja.</td></tr>
+          </tbody></table></div>
+        <h2>Druge trditve</h2>
+        <div class="table-card"><table class="viri">
+          <thead><tr><th>E-pošta</th><th>Stavek, kot stoji v besedilu</th><th>Vir</th><th>Preverjeno</th></tr></thead><tbody>
+          <tr><td>1</td><td>Daikin Altherma 3 R ničesar ne kuri.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Poziv loči kurilne naprave od toplotnih črpalk: »Kurilna naprava je naprava s kuriščem, v katerem zgoreva gorivo in pri tem nastajajo emisije v zrak.« Toplotna črpalka je v pozivu »električna toplotna črpalka«.</td></tr>
+          <tr><td>1</td><td>Toploto jemlje iz zraka.</td><td>Daikin, daikin.si, stran izdelka »Daikin Altherma 3 R, ERGA-EVH«, <a href="https://www.daikin.si/sl_sl/izdelki/product.html/ERGA-EVH.html" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/sl_sl/izdelki/product.html/ERGA-EVH.html</a></td><td>29. 11. 2026. Stran navaja »Zunanja enota izloča toploto iz zunanjega zraka«.</td></tr>
+          <tr><td>1</td><td>Velja, če je stari kotel ob zamenjavi še v uporabi in je po njej uničen.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Vir: višja spodbuda velja, »če je nova toplotna črpalka zamenjala najmanj eno staro kurilno napravo, ki je bila v času zamenjave v uporabi, je zagotavljala toploto centralnemu sistemu ogrevanja stavbe in je bila po zamenjavi uničena«. Tretji pogoj (centralno ogrevanje) je v besedilu v prejšnjem stavku, »kotla centralnega ogrevanja«.</td></tr>
+          <tr><td>1 do 5</td><td>Komercialno sporočilo. Pošiljatelj: [CLIENT: INSERT sender identity]. Odjava je brezplačna: [CLIENT: INSERT working unsubscribe link] (226. člen ZEKom-2).</td><td>PISRS, »Zakon o elektronskih komunikacijah (ZEKom-2)«, neuradno prečiščeno besedilo, 226. člen, <a href="https://pisrs.si/api/datoteke/integracije/358466648" class="src-link" target="_blank" rel="noopener">https://pisrs.si/api/datoteke/integracije/358466648</a>. Drugi vir: Računovodstvo.net, Zakon o elektronskem poslovanju na trgu (ZEPT), »6. člen«, <a href="https://www.racunovodstvo.net/zakonodaja/zept/6-clen" class="src-link" target="_blank" rel="noopener">https://www.racunovodstvo.net/zakonodaja/zept/6-clen</a></td><td>29. 11. 2026. ZEKom-2, 226. člen: prejemnik mora imeti možnost, »da brezplačno in enostavno zavrne takšno uporabo svojega elektronskega naslova«, in sporočilo mora imeti veljaven naslov za prenehanje pošiljanja. ZEPT, 6. člen: komercialno sporočilo mora biti »kot tako jasno razpoznavno«, pošiljatelj pa nedvoumno naveden. Noga je enaka v vseh petih e-poštah, E1 ima še vrstico o ugovoru.</td></tr>
+          <tr><td>1</td><td>Obdelavi osebnih podatkov za neposredno trženje lahko kadar koli ugovarjate (21. člen Splošne uredbe o varstvu podatkov).</td><td>Informacijski pooblaščenec, »Neposredno trženje«, <a href="https://www.ip-rs.si/varstvo-osebnih-podatkov/pravice-posameznika/neposredno-tr%C5%BEenje" class="src-link" target="_blank" rel="noopener">https://www.ip-rs.si/varstvo-osebnih-podatkov/pravice-posameznika/neposredno-trženje</a></td><td>29. 11. 2026. Vir: »Po 21. členu Splošne uredbe ima posameznik, kadar se osebni podatki obdelujejo za namene neposrednega trženja in na podlagi zakonitih interesov upravljavca, pravico, da kadar koli ugovarja obdelavi«. Na to pravico mora upravljavec opozoriti »najpozneje ob prvem komuniciranju«.</td></tr>
+          <tr><td>2</td><td>Višji odstotek pomeni manj elektrike za enako toploto.</td><td>Eko sklad, ENSVET, »Smernice za energijsko učinkovito uporabo toplotnih črpalk«, <a href="https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk</a>. Drugi vir: Daikin Europe, »Daikin Altherma 3 R, Product Catalogue ECPEN22-786A« (v angleščini), <a href="https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf" class="src-link" target="_blank" rel="noopener">https://www.daikin.si/content/dam/document-library/catalogues/heat/air-to-water-heat-pump-low-temperature/erga04-08ev/Daikin%20Altherma%203%20R_Product%20Catalogue_ECPEN22-786A_English.pdf</a></td><td>29. 11. 2026. ENSVET: črpalka pri nižji temperaturi ogrevalne vode »za enako količino toplote porabi manj električne energije«. Katalog za nižjo temperaturo vode (35 °C) navaja višji odstotek kot za 55 °C. Stavek povezuje oba vira.</td></tr>
+          <tr><td>2</td><td>Moč pa določi projektant za vašo hišo.</td><td>Eko sklad, ENSVET, »Smernice za energijsko učinkovito uporabo toplotnih črpalk«, <a href="https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk</a></td><td>29. 11. 2026. Vir: »Na podlagi tega projektant določi potrebno moč toplotne črpalke pri najhladnejših razmerah in zahtevanem temperaturnem režimu.«</td></tr>
+          <tr><td>2</td><td>Svetovalci ENSVET opozarjajo: »Večja moč naprave ne pomeni nujno tudi boljše ali varčnejše rešitve.«</td><td>Eko sklad, ENSVET, »Smernice za energijsko učinkovito uporabo toplotnih črpalk«, <a href="https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk</a></td><td>29. 11. 2026. Citat je v viru dobeseden.</td></tr>
+          <tr><td>2</td><td>Za vas je, če hiši zadošča nižja temperatura vode: talno ogrevanje, nizkotemperaturni radiatorji, že izolirana stavba.</td><td>Eko sklad, ENSVET, »Smernice za energijsko učinkovito uporabo toplotnih črpalk«, <a href="https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/ensvet/svetovalec-svetuje/nasveti/smernice-za-energijsko-ucinkovito-uporabo-toplotnih-crpalk</a>. Drugi vir (samo vprašanje lastnika hiše, ne dokaz): PodSvojoStreho.net (forum), tema »Peč na olje ven, notri nova TČ: Daikin, Nibe, Mitsubishi?«, <a href="https://podsvojostreho.net/forum/printthread.php?tid=58566&page=4" class="src-link" target="_blank" rel="noopener">https://podsvojostreho.net/forum/printthread.php?tid=58566&amp;page=4</a></td><td>29. 11. 2026. ENSVET: črpalka »deluje najbolj učinkovito takrat, ko ogrevalni sistem potrebuje nižje temperature ogrevalne vode«. Temperaturni režim našteva »talno/stensko, nizkotemperaturni radiatorji, konvektorji«, nižje temperature pa dosežemo med drugim »s toplotno zaščito ovoja stavbe«. Na forumu lastnik vpraša, kaj izbrati, »če v cevi sedaj spuščam vodo med 50-55stC« (objava z dne 31. 10. 2014). Pogojna trditev, ne obljuba.</td></tr>
+          <tr><td>3</td><td>Manj papirja za vas: če je naprava na seznamu, tehničnih podatkov ne prilagate posebej.</td><td>Eko sklad, »Informativni seznam ogrevalnih toplotnih črpalk« z oznako 22. 10. 2026 (xlsx), <a href="https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx</a>. Drugi vir: Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Seznam: »Če je proizvod na seznamu, podatkovne dokumentacije ni potrebno posebej prilagati, pri čemer se predpostavlja, da seznam ni popoln.« Poziv zahteva izjavo o skladnosti in podatkovni list le za črpalko, »če ta še ni navedena na informativnem seznamu«. Eko sklad lahko v primeru dvoma zahteva dodatno dokumentacijo.</td></tr>
+          <tr><td>3</td><td>Seznam je informativen, za izbiro odgovarjate sami.</td><td>Eko sklad, »Informativni seznam ogrevalnih toplotnih črpalk« z oznako 22. 10. 2026 (xlsx), <a href="https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/e4e3e3df-a6c1-40be-b037-53323e0ced21/Seznam_toplotne-crpalke_22.10.2026.xlsx</a></td><td>29. 11. 2026. Seznam se imenuje »Informativni seznam«, podatki na njem »so informativne narave«. Seznam pravi: »Izbira proizvajalca in proizvoda je v izključni odgovornosti vlagatelja«.</td></tr>
+          <tr><td>3</td><td>Njegov diagram označuje območja, kjer je moč lahko zmanjšana.</td><td>Daikin Europe, »Daikin Altherma low temperature split, Technical Data EHBH-E6V / EHBH-E9W / EHBX-E6V / EHBX-E9W« (EEDEN22, v angleščini). Na Daikinovih straneh ob preverjanju 29. 11. 2026 javne povezave do tega dokumenta ni bilo najti. Kopija dokumenta pri tretji osebi: <a href="https://renewableheatinghub.co.uk/wp-content/uploads/wpforo/attachments/6370/10578-Daikin-EHBHX-E6VE9WData-BooksEEDEN22English-3.pdf" class="src-link" target="_blank" rel="noopener">https://renewableheatinghub.co.uk/wp-content/uploads/wpforo/attachments/6370/10578-Daikin-EHBHX-E6VE9WData-BooksEEDEN22English-3.pdf</a></td><td>29. 11. 2026. Diagram delovanja pri ogrevanju ima območje, kjer zunanja enota še greje, a z možnim zmanjšanjem moči. Notranja enota in rezervni grelnik grejeta naprej.</td></tr>
+          <tr><td>3</td><td>O miru s sosedi odloči mesto postavitve.</td><td>Svet24, »Sosed nasprotuje vaši toplotni črpalki: jo lahko ustavi?« (10. 10. 2026), <a href="https://svet24.si/dom/gradnja-obnova/toplotna-crpalka-soglasje-vgradnja-1930621" class="src-link" target="_blank" rel="noopener">https://svet24.si/dom/gradnja-obnova/toplotna-crpalka-soglasje-vgradnja-1930621</a>. Drugi vir: Žurnal24, Pod streho, »Hrup sosedove toplotne črpalke mi najeda živce. Kako lahko ukrepam?«, <a href="https://www.zurnal24.si/pod-streho/varcna-hisa/hrup-sosedove-toplotne-crpalke-mi-najeda-zivce-kako-lahko-ukrepam-360219" class="src-link" target="_blank" rel="noopener">https://www.zurnal24.si/pod-streho/varcna-hisa/hrup-sosedove-toplotne-crpalke-mi-najeda-zivce-kako-lahko-ukrepam-360219</a></td><td>29. 11. 2026. Svet24: »Številka v katalogu ni nujno raven hrupa pri sosedovem oknu.« in »Lokacijo izberite tudi glede na sosedova okna«. Žurnal24: hrup je do 10 dB večji na notranjem vogalu hiše. Stavek je sklep iz obeh virov.</td></tr>
+          <tr><td>4</td><td>na forumu je nekdo zapisal: »Mašina ni nič kriva, problem je izvajalec, ki verjetno ne obvlada posla, se ga pa loti.«</td><td>PodSvojoStreho.net (forum), tema »Daikin Altherma 3 H HT«, objava #122 z dne 4. 9. 2021, <a href="https://podsvojostreho.net/forum/showthread.php?tid=77102&page=9" class="src-link" target="_blank" rel="noopener">https://podsvojostreho.net/forum/showthread.php?tid=77102&amp;page=9</a></td><td>29. 11. 2026. Citat je v objavi dobeseden. Zapis anonimnega uporabnika iz leta 2021 v temi o drugem Daikinovem modelu (Altherma 3 H HT). Jezik kupca, ne mnenje stranke in ne priporočilo.</td></tr>
+          <tr><td>4</td><td>To velja tudi za napako zaradi nepravilne namestitve, če je namestitev del prodajne pogodbe in jo izvede prodajalec.</td><td>Računovodstvo.net, Zakon o varstvu potrošnikov (ZVPot-1), »76. člen (neskladnost zaradi nepravilne namestitve)«, <a href="https://www.racunovodstvo.net/zakonodaja/zvpot/76-clen" class="src-link" target="_blank" rel="noopener">https://www.racunovodstvo.net/zakonodaja/zvpot/76-clen</a></td><td>29. 11. 2026. Zakon: »Če je namestitev sestavni del prodajne pogodbe in jo izvede ali je zanjo odgovoren prodajalec, se kakršna koli neskladnost, ki je posledica nepravilne namestitve blaga, šteje za neskladnost blaga.« Velja za potrošnike.</td></tr>
+          <tr><td>4</td><td>Vaša cena je po istem viru odvisna od moči, obstoječega sistema, dodatne opreme in zahtevnosti montaže.</td><td>RTV SLO, oglasno sporočilo (avtor Web Center), »Kaj vpliva na ceno toplotne črpalke?« (2. 7. 2025), <a href="https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750" class="src-link" target="_blank" rel="noopener">https://www.rtvslo.si/oglasno-sporocilo-slovenija/kaj-vpliva-na-ceno-toplotne-crpalke/750750</a></td><td>29. 11. 2026. Vir: »Pomemben dejavnik, ki vpliva na ceno toplotne črpalke, je moč toplotne črpalke« in »Na ceno vpliva tudi montaža in dodatna oprema, saj končna cena vključuje stroške inštalacije, ki se razlikujejo glede na kompleksnost projekta, obstoječi ogrevalni sistem in potrebo po dodatnih komponentah«. Oglasno sporočilo.</td></tr>
+          <tr><td>4</td><td>Eko sklad prizna nakup in vgradnjo črpalke, ne pa radiatorjev in talnega gretja.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Med priznanimi stroški je »nakupa in vgradnje ene toplotne črpalke na stanovanje ali poslovni prostor«. Vir: »Priznani stroški ne vključujejo nakupa ali vgradnje ogrevalnih teles in ogrevalnih sistemov (radiatorsko ogrevanje, talno gretje ipd.).«</td></tr>
+          <tr><td>5</td><td>fotografijo starega kotla, ko je še priključen na centralno ogrevanje,</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Vir: »fotografijo stare kurilne naprave, ko je ta še priklopljena na centralni sistem ogrevanja stavbe, oziroma fotografijo prostora pred odstranitvijo stare kurilne naprave«.</td></tr>
+          <tr><td>5</td><td>posnetek prostora takoj po odstranitvi, pred prenovo in vgradnjo črpalke,</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Vir: »fotografijo prostora, posneto takoj po odstranitvi stare kurilne naprave, pred prenovo prostora in pred vgradnjo nove toplotne črpalke«.</td></tr>
+          <tr><td>5</td><td>izjavo o uničenju kotla.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Vir: »podpisana izjava vlagatelja, podana pod kazensko in materialno odgovornostjo, da je stara kurilna naprava uničena (izjava je del Vloge)«.</td></tr>
+          <tr><td>5</td><td>Vlogo oddate šele po izvedeni naložbi.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a>. Drugi vir: Eko sklad, »Toplotne črpalke: Subvencija«, <a href="https://www.ekosklad.si/prebivalstvo/pridobite-spodbudo/seznam-spodbud/toplotne-crpalke/toplotne-crpalke-subvencija-3" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/prebivalstvo/pridobite-spodbudo/seznam-spodbud/toplotne-crpalke/toplotne-crpalke-subvencija-3</a></td><td>29. 11. 2026. Poziv: spodbuda se dodeli »le za novo naložbo, ki je ob oddaji vloge že izvedena«. Stran poziva: »Rok za oddajo vloge Po izvedeni naložbi«.</td></tr>
+          <tr><td>5</td><td>Sredstva so omejena.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Poziv ima določeno »Skupna višina sredstev po tem javnem pozivu«. Vloge se obravnavajo »po vrstnem redu prispetja«.</td></tr>
+          <tr><td>5</td><td>Če bo vlog več kot denarja, Eko sklad zavrne vse, ki pridejo na vrsto, ko je denar razdeljen. Tudi pravočasne in popolne.</td><td>Eko sklad, »Javni poziv 126SUB-OB26, čistopis«, <a href="https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_%C4%8Distopis.pdf" class="src-link" target="_blank" rel="noopener">https://www.ekosklad.si/uploads/cf57c3e9-d45d-4aff-8342-1d28c5702768/Javni-poziv-126SUB-OB26_čistopis.pdf</a></td><td>29. 11. 2026. Vir: »bo Eko sklad vloge, ki bodo prišle na vrsto za obravnavo po dodelitvi pravice do teh sredstev, zavrnil, ne glede na to, da bodo pravočasne in popolne«. Pogojno pravilo, ne trditev, da je denarja zmanjkalo.</td></tr>
+          </tbody></table></div>
+        <h2>Kaj je ostalo zunaj</h2>
+        <ul class="core-list"><li>Izračunov prihranka, vračilne dobe in stroška ogrevanja ni. Za ta model in za slovensko ceno elektrike ob preverjanju 29. 11. 2026 ni bilo najti vira, ki bi tak izračun podprl.</li></ul>
+        <ul class="core-list"><li>Trditve o sedemletni garanciji ni. Daikin navaja le podaljšanje do 7 let ob registraciji, osnovne tovarniške garancije za Slovenijo ob preverjanju 29. 11. 2026 ni navajal noben pregledan vir.</li></ul>
+        <ul class="core-list"><li>Ni besed, da je naprava najtišja, in ni hrupa »na 1 m«. Katalog navaja nominalne vrednosti brez merilne razdalje.</li></ul>
+        <ul class="core-list"><li>Ni obljube, da naprava v mrazu greje brez rezervnih grelnikov. Daikinovi tehnični podatki navajajo možno zmanjšanje moči in ustavitev pod -25 °C.</li></ul>
+        <ul class="core-list"><li>Cen kompletov iz spletnih trgovin ni. Za en komplet ni bilo dokazano, da je na seznamu Eko sklada, oznake drugega pa ob preverjanju 29. 11. 2026 ni bilo v nobenem pregledanem Daikinovem dokumentu.</li></ul>
+        <ul class="core-list"><li>Cene po odbitku subvencije ni. Priznani stroški in pogoji so za vsako hišo drugačni, zato bi bil tak izračun zavajajoč.</li></ul>
+        <ul class="core-list"><li>Starih zneskov Eko sklada iz prejšnjih zloženk, seznama iz leta 2022 in pretekle tedenske cene olja ni. Viri so zastareli ali jih je nadomestil novejši.</li></ul>
+        <ul class="core-list"><li>Ni trditve, da se poziv zapira ali da je denarja zmanjkalo. Poziv nima datuma izteka in velja do objave zaključka.</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="eyebrow" style="color: var(--color-amber);">kontakt</p>
+      <a href="mailto:ivo@ivofrank.com" class="footer__email">ivo@ivofrank.com</a>
+      <nav class="footer__links" aria-label="Noga">
+        <a href="tel:+38669650553">+386 69 650 553</a>
+        <a href="https://www.ivofrank.com" rel="noopener">www.ivofrank.com</a>
+        <a href="/privacy.html">zasebnost</a>
+        <a href="/pogoji.html">pogoji</a>
+      </nav>
+      <p class="footer__legal">© 2026 Ivo Frank · ivofrank.com</p>
+    </div>
+  </footer>
+
+</body>
+</html>
